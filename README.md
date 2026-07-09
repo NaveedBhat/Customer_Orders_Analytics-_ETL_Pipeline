@@ -380,7 +380,7 @@ Use `databricks.yml` to deploy the job, then click **Run now**.
 
 <div align="center">
 
-*Built with ❤️ using Databricks · Delta Lake · Unity Catalog · PySpark · GitHub*
+*Built with ❤️ using Databricks · Delta Lake · Unity Catalog · PySpark · GitHub · GitLab*
 *DEVELOPED BY ❤️  Naveed Mohammad Bhat*
 
 </div>
